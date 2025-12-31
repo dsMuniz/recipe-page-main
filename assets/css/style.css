@@ -1,0 +1,97 @@
+html {
+    font-size: 62.5%;
+    background-color: hsl(30, 54%, 90%);
+    font-family: 'outfit', sans-serif;
+}
+
+ .kg, *::marker{
+    font-weight: 800;
+    color: hsl(14, 45%, 36%);
+}
+
+body{
+    font-size: 1.6rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.main{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    background-color: hsl(0, 0%, 100%);
+    padding: 50px;
+    border-radius: 20px;
+    margin-top: 50px;
+    gap: 25px;
+}
+
+.main .image-omelette{
+    width: 100%;
+    align-self: center;
+    border-radius: 12px;
+}
+
+.main h1{
+    font-size: 4.1rem;
+    color: hsl(24, 5%, 18%);
+}
+
+h1,h2 {
+        font-family: 'young serif', sans-serif;
+        font-weight: 400;
+}
+
+h2{
+    font-size: 2.8rem;
+    color: hsl(14, 45%, 36%);
+}
+
+p,li {
+    color: hsl(30, 10%, 34%);
+}
+
+.main .preparation-time{
+    background-color: hsl(330, 100%, 98%);
+    color: hsl(332, 51%, 32%);
+    padding: 2rem 4rem;
+    line-height: 2;
+    border-radius: 12px;
+}
+
+.main .preparation-time li::marker{
+    color: hsl(332, 51%, 32%);
+}
+
+.main .ingredients{
+    line-height: 2;
+}
+
+.main .instructions ol li{
+    line-height: 1.5;
+    margin: 12px 0;
+    
+}
+
+.main ul .list, .main ol .list{
+    font-weight: bold;
+}
+
+.nutrition {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.nutrition p{
+    width: 50%;
+    position: relative;
+}
+
+.kg{
+    position: absolute;
+    right: 0;
+    transform: translateX(100%);
+}

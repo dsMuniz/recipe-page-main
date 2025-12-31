@@ -1,0 +1,25 @@
+@media (max-width: 768px) {
+    html{
+        font-size: 55%
+    }
+    
+    body{
+        width: 100%;
+    }
+
+    .main{
+        padding-top: 10px;
+        width: 95%;
+        margin-top: 6px;
+    }
+
+    .main .image-omelette{
+        padding: 0;
+        width: 130%;
+    }
+
+    .main h1{
+        font-size: 3.5rem;
+        text-align: center;
+    }
+}
